@@ -1,0 +1,93 @@
+# Manual de inicio — Gestión de Actas (Instalación desde 0)
+
+## 1) Requisitos previos
+- Máquina limpia con Windows 10/11 o Ubuntu 22.04 (u otra distro reciente).
+- Conexión a internet para descargar herramientas.
+
+### Software necesario
+- XAMPP (Windows) o Apache2 + PHP + MySQL (Linux).
+- phpMyAdmin (opcional pero conveniente).
+- Git.
+
+---
+
+## 2) Preparación (Windows — XAMPP)
+1. Descargar XAMPP desde https://www.apachefriends.org (elige PHP 8.x).
+2. Instalar XAMPP con la configuración por defecto.
+3. Ejecutar XAMPP Control Panel y arrancar **Apache** y **MySQL**.
+4. Copiar la carpeta `gestion_actas` a `C:\xampp\htdocs\gestion_actas`.
+
+---
+
+## 3) Preparación (Linux — Ubuntu)
+1. Actualizar SO:
+   ```bash
+   sudo apt update && sudo apt upgrade -y
+
+2.Instalar LAMP (Apache, MySQL, PHP):
+sudo apt install apache2 mysql-server php libapache2-mod-php php-mysql -y
+
+3.(Opcional) Instalar phpMyAdmin:
+sudo apt install phpmyadmin -y
+(Durante la instalación seleccioná Apache y configurá el acceso.)
+
+4.Copiar el proyecto al directorio web:
+sudo cp -r /ruta/local/gestion_actas /var/www/html/gestion_actas
+sudo chown -R www-data:www-data /var/www/html/gestion_actas
+sudo chmod -R 755 /var/www/html/gestion_actas
+
+Crear la base de datos e importar database.sql
+Usando phpMyAdmin:
+
+Abrir http://localhost/phpmyadmin.
+
+Crear una base de datos llamada gestion_actas (utf8mb4).
+
+Ir a la pestaña Importar y subir sql/database.sql. Importar.
+
+Usando línea de comandos (Linux/Windows con MySQL en PATH):
+mysql -u root -p
+# luego en prompt mysql:
+CREATE DATABASE gestion_actas CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
+exit
+# desde shell:
+mysql -u root -p gestion_actas < /ruta/a/sql/database.sql
+
+Configurar config/db_connect.php
+
+Editar config/db_connect.php con las credenciales de la base de datos:
+<?php
+$host = "localhost";
+$user = "root";
+$pass = ""; // poner la contraseña si existe
+$db   = "gestion_actas";
+
+$conn = new mysqli($host, $user, $pass, $db);
+if ($conn->connect_error) {
+    die("Conexión fallida: " . $conn->connect_error);
+}
+$conn->set_charset("utf8mb4");
+?>
+
+Ajustes finales
+
+Revisar que los nombres de archivos no contengan ñ ni espacios.
+
+Asegurarse de que public/ajax/* esté accesible y que las llamadas AJAX apunten a rutas correctas.
+
+Si usás Linux, asegúrate de permisos para escritura solo donde sea necesario en caso de futura subida de archivos.
+
+Probar el sistema
+
+Abrir en el navegador:
+
+http://localhost/gestion_actas/public/ (o http://<tu-ip>/gestion_actas/public/)
+
+Probar listar materias, alumnos y crear una acta (recuerda: no hay subida de escaneos en esta versión).
+
+Hacer backup (manual rápido)
+
+Desde phpMyAdmin: Exportar la BD.
+
+Desde línea de comandos:
+mysqldump -u root -p gestion_actas > gestion_actas_backup.sql

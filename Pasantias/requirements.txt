@@ -1,0 +1,9 @@
+# Requisitos del entorno (informativo)
+php >= 8.0
+mysql-server >= 5.7   # o MariaDB >= 10.4
+apache2 (o XAMPP para Windows)
+git
+php-mysqli or pdo_mysql
+php-xml
+php-mbstring
+composer (opcional, si agregás dependencias PHP)

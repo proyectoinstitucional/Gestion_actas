@@ -1,0 +1,117 @@
+/* ======== FORMULARIO DE ALUMNOS ======== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fafafa;
+    color: #333;
+    margin: 0;
+}
+
+/* ======== CONTENEDOR PRINCIPAL ======== */
+.container {
+    max-width: 850px;
+    margin: 100px auto 60px auto; /* espacio con navbar */
+    padding: 0 20px;
+}
+
+/* ======== TARJETA ======== */
+.card {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    border: none;
+    overflow: hidden;
+}
+
+/* ======== ENCABEZADO ======== */
+.card-header {
+    background: linear-gradient(135deg, #b71c1c, #8a1212);
+    color: #fff;
+    padding: 15px 20px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+.card-header h4 {
+    font-weight: 700;
+    font-size: 1.2rem;
+    text-align: center;
+    margin: 0;
+}
+
+/* ======== CUERPO ======== */
+.card-body {
+    padding: 25px;
+}
+
+/* ======== CAMPOS DEL FORMULARIO ======== */
+.form-label {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.form-control {
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: all 0.2s ease;
+}
+
+.form-control:focus {
+    border-color: #b71c1c;
+    box-shadow: 0 0 0 0.2rem rgba(183, 28, 28, 0.25);
+}
+
+/* ======== ALERTAS ======== */
+.alert-danger {
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+/* ======== BOTONES ======== */
+.btn-success {
+    background: linear-gradient(135deg, #b71c1c, #8a1212);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 22px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-success:hover {
+    background: linear-gradient(135deg, #8a1212, #b71c1c);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Botón Volver con estilo coherente */
+.btn-secondary {
+    background-color: #fff;
+    color: #b71c1c;
+    border: 2px solid #b71c1c;
+    border-radius: 8px;
+    padding: 9px 18px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background: #b71c1c;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 768px) {
+    .container {
+        margin-top: 70px;
+        padding: 0 15px;
+    }
+
+    .card-body {
+        padding: 18px;
+    }
+
+    .card-header h4 {
+        font-size: 1.1rem;
+    }
+}

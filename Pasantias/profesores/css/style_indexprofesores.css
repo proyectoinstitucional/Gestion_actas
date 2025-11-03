@@ -1,0 +1,167 @@
+/* ======== ESTILO GLOBAL ======== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9fafb;
+    color: #333;
+}
+
+/* ======== CONTENEDOR GENERAL ======== */
+.profesores-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 25px;
+}
+
+/* ======== ENCABEZADO ======== */
+.profesores-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.profesores-titulo {
+    flex: 1;
+    text-align: center;
+    font-weight: 700;
+    color: #b71c1c;
+    font-size: 1.8rem;
+}
+
+/* ======== BOTÓN VOLVER ======== */
+.profesores-volver {
+    text-align: right;
+    margin-bottom: 10px;
+}
+
+.btn-volver {
+    background: linear-gradient(135deg, #b71c1c, #8a1212);
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    transition: all 0.25s ease;
+}
+.btn-volver:hover {
+    background: #8a1212;
+    transform: translateY(-2px);
+}
+
+/* ======== BOTÓN NUEVO PROFESOR ======== */
+.btn-nuevo-profesor {
+    background: linear-gradient(135deg, #2ecc71, #27ae60);
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    transition: all 0.25s ease;
+}
+.btn-nuevo-profesor:hover {
+    background: #27ae60;
+    transform: translateY(-2px);
+}
+
+/* ======== BUSCADOR ======== */
+.profesores-buscador {
+    margin: 25px 0;
+}
+.input-busqueda {
+    width: 50%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+.input-busqueda:focus {
+    border-color: #b71c1c;
+    box-shadow: 0 0 6px rgba(183,28,28,0.3);
+    outline: none;
+}
+
+/* ======== TABLA DE PROFESORES ======== */
+.tabla-profesores {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.tabla-profesores-header th {
+    background: linear-gradient(135deg, #b71c1c, #8a1212);
+    color: #fff;
+    padding: 12px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.tabla-profesores td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.tabla-profesores tr:hover {
+    background-color: #fdf4f4;
+}
+
+/* ======== ESTADOS ======== */
+.estado-activo {
+    background: #2ecc71;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-weight: 600;
+}
+.estado-inactivo {
+    background: #bdc3c7;
+    color: #333;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+/* ======== BOTÓN EDITAR ======== */
+.btn-editar-profesor {
+    background: linear-gradient(135deg, #f1c40f, #f39c12);
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+.btn-editar-profesor:hover {
+    background: #d68910;
+    transform: translateY(-2px);
+}
+
+/* ======== MENSAJE SIN REGISTROS ======== */
+.profesores-sin-registros {
+    text-align: center;
+    font-weight: 600;
+    color: #777;
+    margin-top: 25px;
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 768px) {
+    .input-busqueda {
+        width: 90%;
+    }
+
+    .profesores-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .tabla-profesores {
+        font-size: 0.9rem;
+    }
+}

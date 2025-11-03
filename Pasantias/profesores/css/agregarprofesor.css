@@ -1,0 +1,169 @@
+/* ======== BASE GENERAL ======== */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f9fafb;
+    margin: 0;
+    color: #333;
+}
+
+/* ======== CONTENEDOR PRINCIPAL ======== */
+.contenedor-agregarprofesor {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 14px;
+    padding: 35px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* ======== TÍTULO ======== */
+.titulo-agregarprofesor {
+    text-align: center;
+    font-size: 1.9rem;
+    color: #b71c1c;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+/* ======== FORMULARIO ======== */
+.formulario-agregarprofesor {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.grupo-campos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.campo {
+    flex: 1;
+    min-width: 250px;
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label {
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 6px;
+}
+
+.campo input,
+.campo select {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.campo input:focus,
+.campo select:focus {
+    border-color: #b71c1c;
+    box-shadow: 0 0 6px rgba(183, 28, 28, 0.3);
+    outline: none;
+}
+
+/* ======== SEPARADOR ======== */
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(to right, transparent, #b71c1c, transparent);
+}
+
+/* ======== MATERIAS A CARGO ======== */
+.bloque-materias label {
+    font-weight: 700;
+    display: block;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.lista-materias {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 10px;
+}
+
+.materia-item {
+    background: #fdfdfd;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 10px 12px;
+    transition: all 0.2s ease;
+}
+
+.materia-item:hover {
+    background-color: #f8f8f8;
+}
+
+.materia-item input[type="checkbox"] {
+    accent-color: #b71c1c;
+    transform: scale(1.2);
+    margin-right: 8px;
+}
+
+/* ======== BOTONES ======== */
+.botones-form {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.btn-guardar,
+.btn-volver {
+    padding: 10px 25px;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    color: #fff;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* Botón principal */
+.btn-guardar {
+    background: linear-gradient(135deg, #2ecc71, #27ae60);
+}
+.btn-guardar:hover {
+    background: #27ae60;
+    transform: translateY(-2px);
+}
+
+/* Botón volver */
+.btn-volver {
+    background: linear-gradient(135deg, #b71c1c, #8a1212);
+}
+.btn-volver:hover {
+    background: #8a1212;
+    transform: translateY(-2px);
+}
+
+/* ======== MENSAJE DE ERROR ======== */
+.mensaje-error {
+    text-align: center;
+    color: #b71c1c;
+    font-weight: 600;
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 768px) {
+    .contenedor-agregarprofesor {
+        padding: 20px;
+    }
+    .grupo-campos {
+        flex-direction: column;
+    }
+    .botones-form {
+        flex-direction: column;
+    }
+    .btn-guardar, .btn-volver {
+        width: 100%;
+    }
+}

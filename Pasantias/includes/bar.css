@@ -1,0 +1,117 @@
+/* ======== ESTILOS NAVBAR, HEADER Y FOOTER ======== */
+
+/* === NAVBAR === */
+.navbar-sga {
+    background-color: #b71c1c; /* rojo principal */
+    color: #fff;
+    width: 100%;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar-container-sga {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+}
+
+.navbar-logo-sga {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.navbar-logo-sga img {
+    width: 20%;
+    height: auto;
+}
+
+
+.navbar-title-sga {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.nav-links-sga {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links-sga li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.nav-links-sga li a:hover {
+    color: #ffd6d6;
+    transform: translateY(-2px);
+}
+
+/* === HEADER (fusionado visualmente con navbar) === */
+.header-sga {
+    background-color: #b71c1c;
+    color: #fff;
+    text-align: center;
+    padding: 25px 15px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.header-sga h1 {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/* === FOOTER === */
+.footer-sga {
+    background-color: #f1f1f1;
+    color: #333;
+    text-align: center;
+    padding: 15px 10px;
+    font-size: 0.95rem;
+    margin-top: 40px;
+    border-top: 3px solid #b71c1c;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer-sga span {
+    color: #b71c1c;
+    font-weight: 600;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+    .navbar-container-sga {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links-sga {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+        width: 100%;
+    }
+
+    .nav-links-sga li {
+        width: 100%;
+    }
+
+    .nav-links-sga li a {
+        display: block;
+        padding: 8px 0;
+        width: 100%;
+    }
+}
